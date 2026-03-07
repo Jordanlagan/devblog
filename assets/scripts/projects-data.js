@@ -1,6 +1,45 @@
 // Project Data Structure
 const projects = [
   {
+    id: 'wireframable',
+    title: 'Wireframable',
+    category: 'web-app',
+    shortDescription: 'An AI-powered wireframe generator that turns any live URL into a production-ready mockup in seconds. Crawls the page structure, detects brand assets, and streams a wireframe in real time - built for agencies and developers who bill for speed.',
+    thumbnail: '/assets/images/projects/wireframable/wireframable-logo.png',
+    subtitle: 'AI-Powered Wireframe Generator',
+    techStack: ['Ruby on Rails', 'React', 'Vite', 'Anthropic API', 'PostgreSQL', 'AWS', 'Selenium'],
+    mediaGallery: [
+      { src: '/assets/images/projects/wireframable/wireframable-logo.png', thumbnail: '/assets/images/projects/wireframable/wireframable-logo.png', caption: '', isMainThumbnail: true },
+      { src: '/assets/images/projects/wireframable/wireframable-register.jpg', thumbnail: '/assets/images/projects/wireframable/wireframable-register.jpg', caption: 'Registration screen' },
+      { src: '/assets/images/projects/wireframable/wireframable-generate-wireframe.jpg', thumbnail: '/assets/images/projects/wireframable/wireframable-generate-wireframe.jpg', caption: 'Generate a wireframe from a URL' },
+      { src: '/assets/images/projects/wireframable/wireframable-generating.jpg', thumbnail: '/assets/images/projects/wireframable/wireframable-generating.jpg', caption: 'Wireframe generating in real time' }
+    ],
+    links: {
+      primary: { label: 'Visit Website', url: 'https://wireframable.com/' },
+      external: []
+    },
+    sections: [
+      {
+        type: 'about',
+        title: 'About This Project',
+        content: 'Wireframable is an AI-powered wireframe generator built for agencies and developers who move fast. Paste any live URL, and Wireframable crawls the page structure, detects brand assets (colors, fonts, images, and videos), and streams a production-ready wireframe in real time. Generate multiple variations in seconds, share a link directly with clients, and export clean HTML and CSS ready for development.'
+      },
+      {
+        type: 'features',
+        title: 'Key Features',
+        items: [
+          'Live URL crawling: paste any URL and auto-extract page structure',
+          'Brand asset detection: pulls colors, fonts, images, and videos from the source site',
+          'Real-time AI generation: watch the wireframe build itself live',
+          'Infinite iteration: generate multiple variations instantly',
+          'Production-ready export: clean HTML & CSS ready for hand-off',
+          'Client-ready sharing: share a direct link with no exports or Figma files',
+          'Credits-based pricing: no subscriptions, credits never expire'
+        ]
+      }
+    ]
+  },
+  {
     id: 'datapulse',
     title: 'DataPulse',
     category: 'web-app',
