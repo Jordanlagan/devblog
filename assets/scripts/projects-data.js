@@ -7,6 +7,7 @@ const projects = [
     shortDescription: 'An AI-powered wireframe generator that turns any live URL into a production-ready mockup in seconds. Crawls the page structure, detects brand assets, and streams a wireframe in real time - built for agencies and developers who bill for speed.',
     thumbnail: '/assets/images/projects/wireframable/wireframable-logo.png',
     subtitle: 'AI-Powered Wireframe Generator',
+    containThumbnail: true,
     techStack: ['Ruby on Rails', 'React', 'Vite', 'Anthropic API', 'PostgreSQL', 'AWS', 'Selenium'],
     mediaGallery: [
       { src: '/assets/images/projects/wireframable/wireframable-logo.png', thumbnail: '/assets/images/projects/wireframable/wireframable-logo.png', caption: '', isMainThumbnail: true },
