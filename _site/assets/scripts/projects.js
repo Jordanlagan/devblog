@@ -22,7 +22,7 @@ function renderProjects(filter = 'all') {
     
     card.innerHTML = `
       <div class="project-card-image ${project.category}">
-        <img src="${project.thumbnail}" alt="${project.title}" loading="lazy">
+        <img src="${project.thumbnail}" alt="${project.title}" loading="lazy"${project.containThumbnail ? ' style="object-fit: contain;"' : ''}>
       </div>
       <div class="project-card-body">
         <h3 class="project-card-title">${project.title}</h3>
@@ -62,7 +62,7 @@ function changeMedia(projectId, index) {
     `;
   } else {
     mainViewer.innerHTML = `
-      <img src="${media.src}" alt="${project.title}" class="zoomable" onclick="openImageZoom('${media.src}')" loading="lazy">
+      <img src="${media.src}" alt="${project.title}" class="zoomable" onclick="openImageZoom('${media.src}')" loading="lazy"${project.containThumbnail ? ' style="object-fit: contain;"' : ''}>
     `;
   }
 
@@ -226,7 +226,7 @@ function openProjectDetail(projectId) {
                     <div class="play-button"></div>
                   </div>
                 ` : `
-                  <img src="${firstMedia.src}" alt="${project.title}" class="zoomable" onclick="openImageZoom('${firstMedia.src}')" loading="lazy">
+                  <img src="${firstMedia.src}" alt="${project.title}" class="zoomable" onclick="openImageZoom('${firstMedia.src}')" loading="lazy"${project.containThumbnail ? ' style="object-fit: contain;"' : ''}>
                 `}
               </div>
               <div class="media-caption" style="display: ${firstMedia.caption ? 'block' : 'none'};">${firstMedia.caption}</div>
@@ -242,7 +242,7 @@ function openProjectDetail(projectId) {
           ` : `
           <div style="border-radius: 12px; overflow: hidden; background: #000; margin-bottom: 20px; position: relative; padding-bottom: 56.25%;">
             <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; overflow-y: auto; overflow-x: hidden;">
-              <img src="${firstMedia.src}" alt="${project.title}" class="zoomable" onclick="openImageZoom('${firstMedia.src}')" style="width: 100%; height: auto; min-height: 100%; object-fit: cover; object-position: center; display: block; cursor: zoom-in;" loading="lazy">
+              <img src="${firstMedia.src}" alt="${project.title}" class="zoomable" onclick="openImageZoom('${firstMedia.src}')" style="width: 100%; height: auto; min-height: 100%; object-fit: ${project.containThumbnail ? 'contain' : 'cover'}; object-position: center; display: block; cursor: zoom-in;" loading="lazy">
             </div>
             <div class="media-caption" style="display: ${firstMedia.caption ? 'block' : 'none'};">${firstMedia.caption}</div>
           </div>

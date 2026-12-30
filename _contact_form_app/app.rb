@@ -3,6 +3,7 @@ require 'mail'
 
 configure do
   set :port, 4567
+  set :host_authorization, { permitted_hosts: ['jordanlagan.com', 'www.jordanlagan.com'] }
 
   # Configure Mail gem to use AWS SES SMTP settings
   Mail.defaults do
